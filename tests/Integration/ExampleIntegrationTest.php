@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Plugin_Name\Tests\Integration;
+namespace Apermo\BingoBlock\Tests\Integration;
 
-use Plugin_Name\Plugin;
+use Apermo\BingoBlock\Plugin;
 use WP_UnitTestCase;
 
 /**
